@@ -1,3 +1,5 @@
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/e2eec7c1-01ab-4212-b0b1-347fbdda0ce1" />
+
 Morphs PhotoSort — Lossless Photo & Archive Organizer
 
 Take control of thousands of unsorted photos and .ZIP archives without losing
