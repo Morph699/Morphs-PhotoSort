@@ -1,4 +1,4 @@
-<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/e2eec7c1-01ab-4212-b0b1-347fbdda0ce1" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/9caf7097-7101-4cc7-b01f-d8055c703c9e" />
 
 Morphs PhotoSort — Lossless Photo & Archive Organizer
 
